@@ -1,0 +1,1416 @@
+
+Theme name: Default theme
+Theme data:
+button_component {
+  property_set {
+    key {
+      section_style: EMPHASIS_2
+      button_style: "filled"
+    }
+    color {
+      red: 0.105882354
+      green: 0.21176471
+      blue: 0.25490198
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_1
+      button_style: "filled"
+    }
+    color {
+      red: 0.47058824
+      green: 0.92156863
+      blue: 0.85490197
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: REGULAR
+      button_style: "filled"
+    }
+    color {
+      red: 0.47058824
+      green: 0.92156863
+      blue: 0.85490197
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: REGULAR
+      button_style: "outlined"
+    }
+    color {
+      red: 0.003921569
+      green: 0.70980394
+      blue: 0.64705884
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: REGULAR
+      button_style: "text"
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_1
+      button_style: "text"
+    }
+    color {
+      red: 0.47058824
+      green: 0.92156863
+      blue: 0.85490197
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_2
+      button_style: "text"
+    }
+    color {
+      red: 0.105882354
+      green: 0.21176471
+      blue: 0.25490198
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_1
+      button_style: "outlined"
+    }
+    color {
+      red: 0.47058824
+      green: 0.92156863
+      blue: 0.85490197
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_2
+      button_style: "outlined"
+    }
+    color {
+      red: 0.105882354
+      green: 0.21176471
+      blue: 0.25490198
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+}
+divider_component {
+  property_set {
+    key {
+      section_style: REGULAR
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_1
+    }
+    color {
+      red: 0.18039216
+      green: 0.32941177
+      blue: 0.38431373
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_2
+    }
+  }
+}
+image_carousel_component {
+  property_set {
+    key {
+      section_style: REGULAR
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_1
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_2
+    }
+    active_dot_color {
+      red: 0.105882354
+      green: 0.21176471
+      blue: 0.25490198
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+}
+navigation_component {
+  property_set {
+    side_selection_style: SIDE_BOLD
+    top_nav_separator: NONE
+    top_selection_style: TOP_BOLD
+    transparent_at_top: true
+  }
+}
+scheme_color_component {
+  property_set {
+    key {
+      section_style: REGULAR
+    }
+    accent1 {
+      red: 0.10980392
+      green: 0.21176471
+      blue: 0.25490198
+      alpha {
+        value: 1.0
+      }
+    }
+    accent2 {
+      red: 0.10980392
+      green: 0.21176471
+      blue: 0.25490198
+      alpha {
+        value: 1.0
+      }
+    }
+    accent3 {
+      red: 0.10980392
+      green: 0.21176471
+      blue: 0.25490198
+      alpha {
+        value: 1.0
+      }
+    }
+    dark2 {
+      red: 0.003921569
+      green: 0.70980394
+      blue: 0.64705884
+      alpha {
+        value: 1.0
+      }
+    }
+    link {
+      red: 0.003921569
+      green: 0.70980394
+      blue: 0.64705884
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_1
+    }
+    link {
+      red: 0.47058824
+      green: 0.92156863
+      blue: 0.85490197
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_2
+    }
+    accent1 {
+      red: 0.105882354
+      green: 0.21176471
+      blue: 0.25490198
+      alpha {
+        value: 1.0
+      }
+    }
+    accent2 {
+      red: 0.105882354
+      green: 0.21176471
+      blue: 0.25490198
+      alpha {
+        value: 1.0
+      }
+    }
+    accent3 {
+      red: 0.105882354
+      green: 0.21176471
+      blue: 0.25490198
+      alpha {
+        value: 1.0
+      }
+    }
+    dark2 {
+      red: 0.003921569
+      green: 0.70980394
+      blue: 0.64705884
+      alpha {
+        value: 1.0
+      }
+    }
+    link {
+      red: 0.105882354
+      green: 0.21176471
+      blue: 0.25490198
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+}
+section_component {
+  property_set {
+    key {
+      section_style: REGULAR
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_1
+    }
+    background_color {
+      red: 0.105882354
+      green: 0.21176471
+      blue: 0.25490198
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_2
+    }
+    background_color {
+      red: 0.9098039
+      green: 0.9607843
+      blue: 0.9529412
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+}
+site_component {
+  property_set {
+    primary_color {
+      red: 1.0
+      green: 1.0
+      blue: 1.0
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+}
+text_component {
+  heading_style {
+    heading: 0
+    paragraph_style {
+      line_spacing: 1.25
+      ltr: true
+      spacing_before: 12.0
+    }
+    text_style {
+      font_size: 13.0
+      foreground {
+        scheme: 0
+      }
+      weighted_font_family: "Roboto"
+    }
+  }
+  heading_style {
+    heading: 1
+    paragraph_style {
+      ltr: true
+      spacing_before: 34.0
+    }
+    text_style {
+      bold: true
+      font_size: 50.0
+      foreground {
+        scheme: 4
+      }
+      weighted_font_family: "DM Serif Display"
+    }
+  }
+  heading_style {
+    heading: 2
+    paragraph_style {
+      line_spacing: 1.25
+      ltr: true
+      spacing_before: 18.0
+    }
+    text_style {
+      bold: true
+      font_size: 28.0
+      foreground {
+        scheme: 5
+      }
+      weighted_font_family: "DM Serif Display"
+    }
+  }
+  heading_style {
+    heading: 3
+    paragraph_style {
+      line_spacing: 1.25
+      ltr: true
+      spacing_before: 14.0
+    }
+    text_style {
+      bold: true
+      font_size: 20.0
+      foreground {
+        scheme: 6
+      }
+      weighted_font_family: "DM Serif Display"
+    }
+  }
+  heading_style {
+    heading: 102
+    paragraph_style {
+      line_spacing: 1.25
+      ltr: true
+      spacing_before: 8.0
+    }
+    text_style {
+      bold: true
+      font_size: 10.0
+      foreground {
+        scheme: 2
+      }
+      weighted_font_family: "Roboto"
+    }
+  }
+}
+name: "Default theme"
+id: "1737e5c311be44ff_0"
+spacing_component {
+  property_set {
+    site_width: WIDE
+    frame_selected: false
+  }
+}
+
+----------------------------------------------------
+
+Theme name: Bluesky theme
+Theme data:
+button_component {
+  property_set {
+    key {
+      section_style: EMPHASIS_2
+      button_style: "filled"
+    }
+    color {
+      red: 0.011764706
+      green: 0.015686275
+      blue: 0.36862746
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_1
+      button_style: "filled"
+    }
+    color {
+      red: 0.42745098
+      green: 0.61960787
+      blue: 0.92156863
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: REGULAR
+      button_style: "filled"
+    }
+    color {
+      green: 0.46666667
+      blue: 0.7137255
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: REGULAR
+      button_style: "outlined"
+    }
+    color {
+      green: 0.46666667
+      blue: 0.7137255
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: REGULAR
+      button_style: "text"
+    }
+    color {
+      green: 0.46666667
+      blue: 0.7137255
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_1
+      button_style: "text"
+    }
+    color {
+      red: 0.42745098
+      green: 0.61960787
+      blue: 0.92156863
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_2
+      button_style: "text"
+    }
+    color {
+      red: 0.06666667
+      green: 0.33333334
+      blue: 0.8
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_1
+      button_style: "outlined"
+    }
+    color {
+      red: 0.42745098
+      green: 0.61960787
+      blue: 0.92156863
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_2
+      button_style: "outlined"
+    }
+    color {
+      red: 0.06666667
+      green: 0.33333334
+      blue: 0.8
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+}
+divider_component {
+  property_set {
+    key {
+      section_style: REGULAR
+    }
+    color {
+      red: 0.91764706
+      green: 0.92156863
+      blue: 0.92941177
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_1
+    }
+    color {
+      red: 0.06666667
+      green: 0.33333334
+      blue: 0.8
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_2
+    }
+  }
+}
+image_carousel_component {
+  property_set {
+    key {
+      section_style: REGULAR
+    }
+    active_dot_color {
+      green: 0.46666667
+      blue: 0.7137255
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_1
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_2
+    }
+    active_dot_color {
+      red: 0.06666667
+      green: 0.33333334
+      blue: 0.8
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+}
+navigation_component {
+  property_set {
+    side_selection_style: SIDE_BOLD
+    top_nav_separator: NONE
+    top_selection_style: TOP_BOLD
+    transparent_at_top: true
+  }
+}
+scheme_color_component {
+  property_set {
+    key {
+      section_style: REGULAR
+    }
+    accent1 {
+      green: 0.46666667
+      blue: 0.7137255
+      alpha {
+        value: 1.0
+      }
+    }
+    accent2 {
+      green: 0.46666667
+      blue: 0.7137255
+      alpha {
+        value: 1.0
+      }
+    }
+    accent3 {
+      green: 0.46666667
+      blue: 0.7137255
+      alpha {
+        value: 1.0
+      }
+    }
+    dark1 {
+      red: 0.34901962
+      green: 0.34901962
+      blue: 0.34901962
+      alpha {
+        value: 1.0
+      }
+    }
+    dark2 {
+      green: 0.46666667
+      blue: 0.7137255
+      alpha {
+        value: 1.0
+      }
+    }
+    link {
+      green: 0.46666667
+      blue: 0.7137255
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_1
+    }
+    accent1 {
+      red: 0.91764706
+      green: 0.92156863
+      blue: 0.92941177
+      alpha {
+        value: 1.0
+      }
+    }
+    accent2 {
+      red: 0.91764706
+      green: 0.92156863
+      blue: 0.92941177
+      alpha {
+        value: 1.0
+      }
+    }
+    accent3 {
+      red: 0.91764706
+      green: 0.92156863
+      blue: 0.92941177
+      alpha {
+        value: 1.0
+      }
+    }
+    dark1 {
+      red: 0.91764706
+      green: 0.92156863
+      blue: 0.92941177
+      alpha {
+        value: 1.0
+      }
+    }
+    dark2 {
+      red: 0.91764706
+      green: 0.92156863
+      blue: 0.92941177
+      alpha {
+        value: 1.0
+      }
+    }
+    link {
+      red: 0.42745098
+      green: 0.61960787
+      blue: 0.92156863
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_2
+    }
+    accent1 {
+      red: 1.0
+      green: 1.0
+      blue: 1.0
+      alpha {
+        value: 1.0
+      }
+    }
+    accent2 {
+      red: 1.0
+      green: 1.0
+      blue: 1.0
+      alpha {
+        value: 1.0
+      }
+    }
+    accent3 {
+      red: 1.0
+      green: 1.0
+      blue: 1.0
+      alpha {
+        value: 1.0
+      }
+    }
+    dark1 {
+      red: 1.0
+      green: 1.0
+      blue: 1.0
+      alpha {
+        value: 1.0
+      }
+    }
+    dark2 {
+      red: 1.0
+      green: 1.0
+      blue: 1.0
+      alpha {
+        value: 1.0
+      }
+    }
+    link {
+      red: 0.9764706
+      green: 0.9764706
+      blue: 0.9764706
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+}
+section_component {
+  property_set {
+    key {
+      section_style: REGULAR
+    }
+    background_color {
+      red: 1.0
+      green: 1.0
+      blue: 1.0
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_1
+    }
+    background_color {
+      red: 0.011764706
+      green: 0.015686275
+      blue: 0.36862746
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_2
+    }
+    background_color {
+      green: 0.46666667
+      blue: 0.7137255
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+}
+site_component {
+  property_set {
+    primary_color {
+      red: 1.0
+      green: 1.0
+      blue: 1.0
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+}
+text_component {
+  heading_style {
+    heading: 0
+    paragraph_style {
+      line_spacing: 1.25
+      ltr: true
+      spacing_before: 12.0
+    }
+    text_style {
+      bold: false
+      font_size: 13.0
+      foreground {
+        scheme: 0
+      }
+      weighted_font_family: "Roboto"
+    }
+  }
+  heading_style {
+    heading: 1
+    paragraph_style {
+      ltr: true
+      spacing_before: 34.0
+    }
+    text_style {
+      bold: true
+      font_size: 40.0
+      foreground {
+        scheme: 4
+      }
+      weighted_font_family: "Roboto"
+    }
+  }
+  heading_style {
+    heading: 2
+    paragraph_style {
+      line_spacing: 1.25
+      ltr: true
+      spacing_before: 18.0
+    }
+    text_style {
+      bold: true
+      font_size: 30.0
+      foreground {
+        scheme: 5
+      }
+      weighted_font_family: "Roboto"
+    }
+  }
+  heading_style {
+    heading: 3
+    paragraph_style {
+      line_spacing: 1.25
+      ltr: true
+      spacing_before: 14.0
+    }
+    text_style {
+      bold: true
+      font_size: 18.0
+      foreground {
+        scheme: 6
+      }
+      weighted_font_family: "Roboto"
+    }
+  }
+  heading_style {
+    heading: 102
+    paragraph_style {
+      line_spacing: 1.25
+      ltr: true
+      spacing_before: 8.0
+    }
+    text_style {
+      bold: false
+      font_size: 11.0
+      foreground {
+        scheme: 2
+      }
+      weighted_font_family: "Roboto"
+    }
+  }
+}
+name: "Bluesky theme"
+id: "53d27156e6e8140a_5"
+spacing_component {
+  property_set {
+    site_width: WIDE
+    frame_selected: false
+  }
+}
+
+----------------------------------------------------
+
+Theme name: Kurt Default theme
+Theme data:
+button_component {
+  property_set {
+    key {
+      section_style: EMPHASIS_2
+      button_style: "filled"
+    }
+    color {
+      red: 0.06666667
+      green: 0.33333334
+      blue: 0.8
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_1
+      button_style: "filled"
+    }
+    color {
+      red: 0.42745098
+      green: 0.61960787
+      blue: 0.92156863
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: REGULAR
+      button_style: "filled"
+    }
+    color {
+      red: 0.06666667
+      green: 0.33333334
+      blue: 0.8
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: REGULAR
+      button_style: "outlined"
+    }
+    color {
+      red: 0.06666667
+      green: 0.33333334
+      blue: 0.8
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: REGULAR
+      button_style: "text"
+    }
+    color {
+      red: 0.06666667
+      green: 0.33333334
+      blue: 0.8
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_1
+      button_style: "text"
+    }
+    color {
+      red: 0.42745098
+      green: 0.61960787
+      blue: 0.92156863
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_2
+      button_style: "text"
+    }
+    color {
+      red: 0.06666667
+      green: 0.33333334
+      blue: 0.8
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_1
+      button_style: "outlined"
+    }
+    color {
+      red: 0.42745098
+      green: 0.61960787
+      blue: 0.92156863
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_2
+      button_style: "outlined"
+    }
+    color {
+      red: 0.06666667
+      green: 0.33333334
+      blue: 0.8
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+}
+divider_component {
+  property_set {
+    key {
+      section_style: REGULAR
+    }
+    color {
+      red: 0.91764706
+      green: 0.92156863
+      blue: 0.92941177
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_1
+    }
+    color {
+      red: 0.2627451
+      green: 0.2627451
+      blue: 0.2627451
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_2
+    }
+  }
+}
+image_carousel_component {
+  property_set {
+    key {
+      section_style: REGULAR
+    }
+    active_dot_color {
+      red: 0.06666667
+      green: 0.33333334
+      blue: 0.8
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_1
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_2
+    }
+    active_dot_color {
+      red: 0.06666667
+      green: 0.33333334
+      blue: 0.8
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+}
+navigation_component {
+  property_set {
+    side_selection_style: SIDE_BOLD
+    top_nav_separator: NONE
+    top_selection_style: TOP_BOLD
+    transparent_at_top: true
+  }
+}
+scheme_color_component {
+  property_set {
+    key {
+      section_style: REGULAR
+    }
+    accent1 {
+      red: 0.10980392
+      green: 0.10980392
+      blue: 0.10980392
+      alpha {
+        value: 1.0
+      }
+    }
+    accent2 {
+      red: 0.10980392
+      green: 0.10980392
+      blue: 0.10980392
+      alpha {
+        value: 1.0
+      }
+    }
+    accent3 {
+      red: 0.10980392
+      green: 0.10980392
+      blue: 0.10980392
+      alpha {
+        value: 1.0
+      }
+    }
+    dark1 {
+      red: 0.34901962
+      green: 0.34901962
+      blue: 0.34901962
+      alpha {
+        value: 1.0
+      }
+    }
+    dark2 {
+      red: 0.06666667
+      green: 0.33333334
+      blue: 0.8
+      alpha {
+        value: 1.0
+      }
+    }
+    link {
+      red: 0.06666667
+      green: 0.33333334
+      blue: 0.8
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_1
+    }
+    accent1 {
+      red: 0.91764706
+      green: 0.92156863
+      blue: 0.92941177
+      alpha {
+        value: 1.0
+      }
+    }
+    accent2 {
+      red: 0.91764706
+      green: 0.92156863
+      blue: 0.92941177
+      alpha {
+        value: 1.0
+      }
+    }
+    accent3 {
+      red: 0.91764706
+      green: 0.92156863
+      blue: 0.92941177
+      alpha {
+        value: 1.0
+      }
+    }
+    dark1 {
+      red: 0.91764706
+      green: 0.92156863
+      blue: 0.92941177
+      alpha {
+        value: 1.0
+      }
+    }
+    dark2 {
+      red: 0.91764706
+      green: 0.92156863
+      blue: 0.92941177
+      alpha {
+        value: 1.0
+      }
+    }
+    link {
+      red: 0.42745098
+      green: 0.61960787
+      blue: 0.92156863
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_2
+    }
+    accent1 {
+      alpha {
+        value: 1.0
+      }
+    }
+    accent2 {
+      alpha {
+        value: 1.0
+      }
+    }
+    accent3 {
+      alpha {
+        value: 1.0
+      }
+    }
+    dark1 {
+      alpha {
+        value: 1.0
+      }
+    }
+    dark2 {
+      alpha {
+        value: 1.0
+      }
+    }
+    link {
+      red: 0.06666667
+      green: 0.33333334
+      blue: 0.8
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+}
+section_component {
+  property_set {
+    key {
+      section_style: REGULAR
+    }
+    background_color {
+      red: 1.0
+      green: 1.0
+      blue: 1.0
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_1
+    }
+    background_color {
+      red: 0.10980392
+      green: 0.10980392
+      blue: 0.10980392
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+  property_set {
+    key {
+      section_style: EMPHASIS_2
+    }
+    background_color {
+      red: 0.96862745
+      green: 0.96862745
+      blue: 0.96862745
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+}
+site_component {
+  property_set {
+    primary_color {
+      red: 1.0
+      green: 1.0
+      blue: 1.0
+      alpha {
+        value: 1.0
+      }
+    }
+  }
+}
+text_component {
+  heading_style {
+    heading: 0
+    paragraph_style {
+      line_spacing: 1.25
+      ltr: true
+      spacing_before: 12.0
+    }
+    text_style {
+      bold: false
+      font_size: 13.0
+      foreground {
+        scheme: 0
+      }
+      weighted_font_family: "Inter"
+    }
+  }
+  heading_style {
+    heading: 1
+    paragraph_style {
+      ltr: true
+      spacing_before: 34.0
+    }
+    text_style {
+      bold: true
+      font_size: 40.0
+      foreground {
+        scheme: 4
+      }
+      weighted_font_family: "Inter Tight"
+    }
+  }
+  heading_style {
+    heading: 2
+    paragraph_style {
+      line_spacing: 1.25
+      ltr: true
+      spacing_before: 18.0
+    }
+    text_style {
+      bold: true
+      font_size: 30.0
+      foreground {
+        scheme: 5
+      }
+      weighted_font_family: "Inter Tight"
+    }
+  }
+  heading_style {
+    heading: 3
+    paragraph_style {
+      line_spacing: 1.25
+      ltr: true
+      spacing_before: 14.0
+    }
+    text_style {
+      bold: true
+      font_size: 18.0
+      foreground {
+        scheme: 6
+      }
+      weighted_font_family: "Inter Tight"
+    }
+  }
+  heading_style {
+    heading: 102
+    paragraph_style {
+      line_spacing: 1.25
+      ltr: true
+      spacing_before: 8.0
+    }
+    text_style {
+      bold: true
+      font_size: 11.0
+      foreground {
+        scheme: 2
+      }
+      weighted_font_family: "Inter"
+    }
+  }
+}
+name: "Kurt Default theme"
+id: "6880677e243366ec_0"
+spacing_component {
+  property_set {
+    site_width: WIDE
+    frame_selected: false
+  }
+}
+
+----------------------------------------------------
